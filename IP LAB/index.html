@@ -3,20 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>Personal Portfolio | Rakeb Mesfin</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header> 
-    <h1>Welcome to My World!</h1>
-    <p>Hello, I'm Rakeb Mesfin.</p>
-    <p>Software Engineering Student | Future Developer | Lifelong Learner</p>
-    <img src="images/Profile picture of Rakeb.jpg " alt="My Profile picture" width="200">
-    <p>I am passionate about becoming a better version of myself in every aspect of life.</p>
 
-
-    <h2>Explore My website</h2>
-    <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a> |
             <a href="about.html">About Me</a> |
             <a href="skills.html">Skills &amp; Education</a> |
             <a href="projects.html">Projects &amp; Achievements</a> |
@@ -24,30 +18,58 @@
             <a href="contact.html">Contact Me</a>
         </nav>
     </header>
-    <h2>A Little About Me</h2>
-    <p>I am a third-year Software Engineering student at AASTU who is passionate about technology, innovation and personal growth.</p>
-    <p><a href="about.html">Discover my story</a></p>
 
-    <h2> What I`m Working Toward</h2>
-    <UL>
-        <li>Java</li>
-        <li>CSS</li>
-        <li>HTML</li>
-        <li>Creating the unimagined </li>
-        <li>Thinking beyond Limits</li>
-    </UL>
-    <p><a href="skills.html">Explore my skills</a></p>
-    <section>
-    <h2>My personal Motto</h2>
-    <blockquote>
-    <p>"Pray like everything depends on GOD, work like everything depends on you."</p>
-    </blockquote>
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Welcome to My World!</h1>
+                <p class="tagline">Software Engineering Student | Future Developer | Lifelong Learner</p>
+                <p>Hello, I'm Rakeb Mesfin. I am passionate about becoming a better version of myself in every aspect of life.</p>
+                <p>
+                    <a href="about.html" class="button">Discover my story</a>
+                    <a href="projects.html" class="button-outline">Explore my work</a>
+                </p>
+            </div>
+
+            <figure class="hero-image">
+                <img id="profile-photo" src="C:\Users\hp\Documents\IP LAB\images\Profile picture of Rakeb.jpg" alt="Profile picture of Rakeb Mesfin">
+                <figcaption>A little about me: Rakeb Mesfin</figcaption>
+            </figure>
         </section>
-    <h3>Explore My work</h3>
-    <p>Visit my <a href="projects and achievemnets">Projects and achievememts</a> </p>
+
+        <section>
+            <h2>A Little About Me</h2>
+            <p>I am a 3rd year software engineering student at AASTU who is passionate about technology, innovation and personal growth.</p>
+            <p><a href="about.html">Discover my story</a></p>
+        </section>
+
+        <section class="dark">
+            <h2>What I'm Working Toward</h2>
+            <ul class="numbered">
+                <li>Java</li>
+                <li>CSS</li>
+                <li>HTML</li>
+                <li>Creating the unimagined</li>
+                <li>Thinking beyond limits</li>
+            </ul>
+            <p><a href="skills.html">Explore my skills</a></p>
+        </section>
+
+        <section>
+            <h2>My Personal Motto</h2>
+            <blockquote>Pray like everything depends on God, work like everything depends on you.</blockquote>
+        </section>
+
+        <section>
+            <h2>Explore My Work</h2>
+            <p>Ideas become real through action. See what I have built and achieved so far.</p>
+            <p><a href="projects.html" class="button">Projects and achievements</a></p>
+        </section>
+    </main>
+
     <footer>
-        <p>&copy; 2026 Rakeb Mesfin. Personal Website</p>
-        <p><a href="contact.html">Get in touch</a></p>
+        <p>&copy; 2026 Rakeb Mesfin. Personal Website.</p>
+        <a href="contact.html">Get in touch</a>
     </footer>
 
 </body>

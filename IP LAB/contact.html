@@ -1,188 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me | Rakeb Mesfin</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Rakeb Mesfin: send a message, ask a question, or connect online.">
+  <title>Contact Me | Rakeb Mesfin</title>
+  <link rel="stylesheet" href="C:\Users\hp\Documents\IP LAB\style.css">
 </head>
-<body>
+<body class="page-contact">
 
-    <header>
-        <h1>Contact Me</h1>
-        <p>I welcome questions, ideas, feedback, and opportunities to connect.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Rakeb Mesfin, home">RM<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="skills.html">Skills &amp; Education</a></li>
+          <li><a href="projects.html">Projects &amp; Achievements</a></li>
+          <li><a href="media.html">My Media &amp; Interests</a></li>
+          <li><a href="contact.html" aria-current="page" class="active">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
-            <a href="about.html">About Me</a> |
-            <a href="skills.html">Skills &amp; Education</a> |
-            <a href="projects.html">Projects &amp; Achievements</a> |
-            <a href="media.html">Media &amp; Interests</a> |
-            <a href="contact.html">Contact Me</a>
-        </nav>
-    </header>
+  <main class="container contact-layout">
 
-    <main>
-        <section>
-            <h2>Contact Information</h2>
+    <aside class="contact-info" aria-labelledby="info-heading">
+      <h2 id="info-heading">Email address</h2>
+      <p><a href="mailto:rakebmesfin2416@gmail.com">rakebmesfin2416@gmail.com</a></p>
+    </aside>
 
-            <p>Email:
-                <a href="mailto:info@rakebmesfin2416,com">
-                    rakebmesfin2416@gmail.com
-                </a>
-            </p>
+    <section class="contact-form-section" aria-labelledby="form-heading">
+      <h1 id="form-heading">Send Me a Message</h1>
 
+      <form id="contact-form" action="#" method="post">
 
-        </section>
+        <fieldset>
+          <legend>Personal Information</legend>
 
-        <section>
-            <h2>Send Me a Message</h2>
+          <div class="field">
+            <label for="fullname">Full Name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"
+                   required minlength="3" maxlength="60" autocomplete="name">
+          </div>
 
-            <form action="#" method="get">
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com"
+                     required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+251 9XX XXX XXX"
+                     pattern="\+?[0-9\s\-]{9,15}" title="Use digits, spaces or dashes, for example +251 912 345 678"
+                     autocomplete="tel">
+            </div>
+          </div>
 
-                <fieldset>
-                    <legend>Personal Information</legend>
+          <div class="field">
+            <label for="website">Your Website</label>
+            <input type="url" id="website" name="website" placeholder="https://example.com">
+          </div>
+        </fieldset>
 
-                    <p>
-                        <label for="fullname">Full Name:</label><br>
-                        <input
-                            type="text"
-                            id="fullname"
-                            name="fullname"
-                            placeholder="Enter your full name"
-                            required
-                            minlength="2"
-                            maxlength="80">
-                    </p>
+        <fieldset>
+          <legend>Message Details</legend>
 
-                    <p>
-                        <label for="email">Email Address:</label><br>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="you@example.com"
-                            required>
-                    </p>
+          <div class="field">
+            <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+            <select id="subject" name="subject" required>
+              <option value="">-- Select a subject --</option>
+              <option value="question">General question</option>
+              <option value="feedback">Website feedback</option>
+              <option value="collaboration">Collaboration opportunity</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
 
-                    <p>
-                        <label for="phone">Phone Number:</label><br>
-                        <input
-                            type="tel"
-                            id="phone"
-                            name="phone"
-                            placeholder="+251 9XX XXX XXX"
-                            pattern="[+0-9 ()-]{7,20}">
-                    </p>
+          <div class="field">
+            <span class="label-text" id="source-label">How did you find my website?</span>
+            <div class="radio-group" role="radiogroup" aria-labelledby="source-label">
+              <label class="inline" for="src-search">
+                <input type="radio" id="src-search" name="source" value="search"> Search Engine
+              </label>
+              <label class="inline" for="src-social">
+                <input type="radio" id="src-social" name="source" value="social"> Social Media
+              </label>
+              <label class="inline" for="src-friend">
+                <input type="radio" id="src-friend" name="source" value="friend"> Friend or Colleague
+              </label>
+            </div>
+          </div>
 
-                    <p>
-                        <label for="website">Your Website:</label><br>
-                        <input
-                            type="url"
-                            id="website"
-                            name="website"
-                            placeholder="https://example.com">
-                    </p>
-                </fieldset>
+          <div class="field">
+            <label for="message">Your Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="Write your message here..."
+                      required minlength="10" maxlength="500"></textarea>
+          </div>
+        </fieldset>
 
-                <fieldset>
-                    <legend>Message Details</legend>
+        <fieldset>
+          <legend>Optional Information</legend>
 
-                    <p>
-                        <label for="subject">Subject:</label><br>
-                        <select id="subject" name="subject" required>
-                            <option value="">-- Select a subject --</option>
-                            <option value="question">Question</option>
-                            <option value="feedback">Feedback</option>
-                            <option value="collaboration">Collaboration</option>
-                            <option value="other">Other</option>
-                        </select>
-                    </p>
+          <div class="field-row">
+            <div class="field">
+              <label for="contact-date">Preferred Contact Date</label>
+              <input type="date" id="contact-date" name="contact_date" min="2026-01-01">
+            </div>
+            <div class="field">
+              <label for="color">Choose a Favourite Color</label>
+              <input type="color" id="color" name="color" value="#f55c37">
+            </div>
+          </div>
 
-                    <p>How did you find my website?</p>
+          <div class="field">
+            <label for="rating">Rate My Website (1–10)</label>
+            <input type="range" id="rating" name="rating" min="1" max="10" value="7">
+            <div class="range-labels">
+              <span>1 — Needs improvement</span>
+              <span>10 — Excellent</span>
+            </div>
+          </div>
 
-                    <input type="radio" id="search" name="source" value="search">
-                    <label for="search">Search Engine</label><br>
+          <div class="field">
+            <label class="inline" for="reply">
+              <input type="checkbox" id="reply" name="reply" value="yes"> I would like a reply to my message.
+            </label>
+          </div>
+        </fieldset>
 
-                    <input type="radio" id="social" name="source" value="social">
-                    <label for="social">Social Media</label><br>
-                    <input type="radio" id="friend" name="source" value="friend">
-                    <label for="friend">Friend or Colleague</label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Submit Message &rarr;</button>
+          <button type="reset" class="btn btn-outline">Clear Form</button>
+        </div>
+        <p class="form-note">Fields marked with * are required. Your browser will check the required fields
+          and input formats before submitting.</p>
+      </form>
+    </section>
+  </main>
 
-                    <p>
-                        <label for="message">Your Message:</label><br>
-                        <textarea
-                            id="message"
-                            name="message"
-                            rows="6"
-                            cols="40"
-                            placeholder="Write your message here..."
-                            required
-                            minlength="10"
-                            maxlength="2000"></textarea>
-                    </p>
-                </fieldset>
+  <section class="container connect" aria-labelledby="connect-heading">
+    <h2 id="connect-heading">Other Ways to Connect</h2>
+    <p>You can also connect with me through professional networks or other platforms.</p>
+    <ul class="connect-links">
+      <li><a href="https://github.com/Rakebmes" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a></li>
+    </ul>
+  </section>
 
-                <fieldset>
-                    <legend>Optional Information</legend>
-
-                    <p>
-                        <label for="contact-date">Preferred Contact Date:</label><br>
-                        <input
-                            type="date"
-                            id="contact-date"
-                            name="contact-date">
-                    </p>
-
-                    <p>
-                        <label for="color">Choose a Favourite Color:</label><br>
-                        <input
-                            type="color"
-                            id="color"
-                            name="color"
-                            value="#336699">
-                    </p>
-
-                    <p>
-                        <label for="rating">Rate My Website (1–10):</label><br>
-                        <input
-                            type="number"
-                            id="rating"
-                            name="rating"
-                            min="1"
-                            max="10">
-                    </p>
-
-                    <p>
-                        <input
-                            type="checkbox"
-                            id="reply"
-                            name="reply"
-                            value="yes">
-
-                        <label for="reply">
-                            I would like a reply to my message.
-                        </label>
-                    </p>
-                </fieldset>
-
-                <p>
-                    <button type="submit">Submit Message</button>
-                    <button type="reset">Clear Form</button>
-                </p>
-
-            
-
-            </form>
-        </section>
-
-        
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Rakeb Mesfin. Personal Portfolio.</p>
-        <p>Thank you for visiting my website!</p>
-        <a href="index.html">Return to Home</a>
-    </footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Rakeb Mesfin. Personal website.</p>
+      <a href="contact.html">Contact Me &#8599;</a>
+    </div>
+  </footer>
 
 </body>
 </html>
